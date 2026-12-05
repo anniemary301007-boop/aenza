@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/gray"
+        android:paddingTop="112dp">
+
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hi, Annie "
+            android:fontFamily="@font/fredericka_the_great"
+            android:textColor="#C9AA27"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp" />
+
+
+        <TextView
+            android:id="@+id/orderFoodText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What Are You Looking For?"
+            android:fontFamily="@font/fredericka_the_great"
+            android:textColor="#C9A227"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/pizzaImage"
+                    android:layout_width="match_parent"
+                    android:layout_marginBottom="10dp"
+                    android:layout_height="140dp"
+                    android:src="@drawable/dress"
+                    android:scaleType="fitCenter" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/dressbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Dresses" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/shoe"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/shoe"
+                    android:scaleType="centerCrop" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/shoebutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Shoes" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/bag"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/bag"
+                    android:scaleType="centerCrop" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/bagbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Bags" />
+
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/watch"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/watch"
+                    android:scaleType="centerCrop" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/watchbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Watches" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/makeup"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/makeup"
+                    android:scaleType="centerCrop" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/makeupbutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Makeup Items" />
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/jewellery"
+                    android:layout_width="match_parent"
+                    android:layout_marginBottom="10dp"
+                    android:layout_height="135dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/jewellery" />
+
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/jewellerybutton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/fredericka_the_great"
+                    android:background="@drawable/dashbotton"
+                    android:textColor="#C9A227"
+                    android:text="View Jewellery"
+                    android:layout_marginBottom="30dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+</ScrollView>
+
+
+
+
+

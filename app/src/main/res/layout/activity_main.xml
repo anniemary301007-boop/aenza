@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="84dp"
+        android:layout_gravity="left"
+        android:fontFamily="@font/fredericka_the_great"
+        android:text="Aenza"
+        android:textColor="#C9A227"
+        android:textSize="49sp" />
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="115dp"
+        android:layout_height="115dp"
+        android:layout_gravity="center"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="84dp"
+        android:fontFamily="@font/fredericka_the_great"
+        android:text="LOGIN PAGE"
+        android:textColor="#C9A227"
+        android:textSize="44sp" />
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="285dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FFD700"
+        android:textColorHint="#94A3B8"
+        android:hint="Enter Your UserName"
+        android:textSize="20sp"
+        android:fontFamily="@font/fredericka_the_great"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="285dp"
+        android:layout_height="wrap_content"
+        android:textColorHint="#94A3B8"
+        android:backgroundTint="#FFD700"
+        android:hint="Enter Your Password"
+        android:textSize="20sp"
+        android:fontFamily="@font/fredericka_the_great"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button2"
+        android:layout_width="169dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/dashbotton"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:onClick="login"
+        android:text="LOGIN"
+        android:textSize="20sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:text="(or)"
+        android:textColor="@color/white"
+        android:textSize="15sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:text="Create an Account"
+        android:textColor="@color/white"
+        android:textSize="17sp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:background="@drawable/dashbotton"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:onClick="signup"
+        android:text="SIGNUP"
+
+        android:textSize="10sp"
+        android:layout_marginBottom="20dp"/>
+
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gray"
+    android:orientation="vertical"
+    android:gravity="left"
+    android:paddingTop="80dp">
+
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:text="AENZA"
+        android:layout_marginBottom="10dp"
+        android:textSize="42sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="wrap_content"
+        android:layout_height="255dp"
+        android:scaleType="fitCenter"
+        android:layout_gravity="center"
+        android:src="@drawable/dress1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elegant Black Dress"
+        android:textColor="#C9A227"
+        android:textSize="16sp"
+        android:fontFamily="@font/fredericka_the_great"
+        android:gravity="center"
+        android:layout_marginTop="8dp" />
+
+
+    <TextView
+        android:layout_width="98dp"
+        android:layout_height="wrap_content"
+        android:text="₹899"
+        android:layout_marginBottom="5dp"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="10% off"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:textSize="20sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Additional Details:"
+        android:layout_marginBottom="10dp"
+        android:textStyle="bold"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+
+        android:textSize="17sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/alatsi"
+        android:text="This elegant black dress is made from premium-quality satin fabric, offering a smooth and comfortable feel. It features a modern design with a flattering fit, making it perfect for parties, dinner dates, evening events, and special occasions. The classic black color gives the dress a timeless and sophisticated look. It is available in multiple sizes and is recommended to be hand washed for better fabric care."
+        android:textColor="#C9A227"
+        android:textSize="12sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="Customer Ratings and Reviews"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <RatingBar
+        android:id="@+id/ratingBar1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:rating="4"
+        android:stepSize="1"
+        android:isIndicator="true"
+        android:progressTint="#D4AF37"
+        android:layout_marginBottom="10dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reviews:"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:layout_marginBottom="10dp"
+        android:textStyle="bold"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Absolutely beautiful dress! The fabric feels premium and the fit is perfect. It looks very elegant when worn."
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:layout_marginBottom="10dp"
+        android:textStyle="bold"/>
+
+   <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:layout_gravity="center"
+       android:background="@drawable/dashbotton"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:layout_marginBottom="20dp"
+        android:text="Place Order"
+
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
+</ScrollView>

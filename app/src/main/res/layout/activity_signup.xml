@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg"
+    android:paddingTop="55dp">
+
+    <TextView
+        android:id="@+id/createAccountText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="@font/fredericka_the_great"
+        android:gravity="center"
+        android:text="Create an Account"
+        android:textColor="#FFD700"
+        android:textSize="30sp"
+        />
+
+
+    <EditText
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Name"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColorHint="#94A3B8"
+        android:backgroundTint="#FFD700"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="15dp" />
+
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColorHint="#94A3B8"
+        android:backgroundTint="#FFD700"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="15dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Age"
+        android:textColor="#FFD700"
+        android:textSize="18sp"
+        android:layout_gravity="left"
+        android:layout_marginBottom="5dp"
+        android:fontFamily="@font/fredericka_the_great"/>
+
+
+    <Spinner
+        android:id="@+id/ageSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:layout_marginBottom="20dp" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFD700"
+        android:text="Gender"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textSize="18sp"
+
+        android:layout_marginBottom="5dp" />
+
+    <RadioGroup
+        android:id="@+id/genderGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+        <RadioButton
+            android:id="@+id/female"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:text="Female"
+            android:fontFamily="@font/fredericka_the_great"
+            android:layout_marginEnd="15dp" />
+
+        <RadioButton
+            android:id="@+id/male"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:fontFamily="@font/fredericka_the_great"
+            android:text="Male"
+            android:layout_marginEnd="15dp" />
+
+        <RadioButton
+            android:id="@+id/other"
+            android:layout_width="wrap_content"
+            android:fontFamily="@font/fredericka_the_great"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"
+            android:text="Other" />
+
+    </RadioGroup>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date of Birth"
+        android:textColor="#FFD700"
+        android:textSize="18sp"
+        android:layout_gravity="left"
+        android:layout_marginBottom="5dp"
+        android:fontFamily="@font/fredericka_the_great"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/dobButton"
+        android:layout_width="144dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left"
+        android:background="@drawable/dashbotton"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:layout_marginBottom="20dp"
+        android:text="Select Date of Birth" />
+    <EditText
+        android:id="@+id/signupUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColorHint="#94A3B8"
+        android:fontFamily="@font/fredericka_the_great"
+        android:backgroundTint="#FFD700"
+        android:hint="Username"
+        android:inputType="text"
+        android:layout_marginBottom="15dp" />
+    <EditText
+        android:id="@+id/signupPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColorHint="#94A3B8"
+        android:backgroundTint="#FFD700"
+        android:inputType="textPassword"
+        android:layout_marginBottom="15dp" />
+    <CheckBox
+        android:id="@+id/termsCheckbox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/fredericka_the_great"
+        android:text="I agree all the terms and condition"
+        android:textColor="@color/white"
+        android:layout_marginBottom="20dp" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signupButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="SIGN UP"
+        android:background="@drawable/dashbotton"
+        android:fontFamily="@font/fredericka_the_great"
+        android:textColor="#C9A227"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+</LinearLayout>
+</ScrollView>
+
+
